@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
-  <TalendProperties:Project xmi:id="_YNz58De8EfG4If2NDhyEuQ" label="Etl_refatoring_CKPI_CANADA" description="" language="java" technicalLabel="ETL_REFATORING_CKPI_CANADA" local="true" author="_YN3kUDe8EfG4If2NDhyEuQ" productVersion="Talend Real-time Big Data Platform-8.0.1.20250423_1207-patch" type="DQ" itemsRelationVersion="1.3">
-    <migrationTask xmi:id="_YO9wgDe8EfG4If2NDhyEuQ" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
-  </TalendProperties:Project>
-  <TalendProperties:User xmi:id="_YN3kUDe8EfG4If2NDhyEuQ" login="user@talend.com"/>
-</xmi:XMI>

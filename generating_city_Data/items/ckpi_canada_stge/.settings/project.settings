@@ -67,7 +67,7 @@
         "show" : true,
         "field" : "DIRECTORY",
         "name" : "FILE_PATH",
-        "value" : "\"C:/8WKSP/.metadata\"",
+        "value" : "\"C:/Users/SaiSumanth.Kollipara/Documents/Talend-Studio-20200219_1130-V7.3.1/Talend-Studio-20200219_1130-V7.3.1/workspace/.metadata\"",
         "contextMode" : false
       }, {
         "show" : true,
@@ -115,7 +115,7 @@
         "show" : true,
         "field" : "CLOSED_LIST",
         "name" : "DB_VERSION",
-        "value" : "ORACLE_18",
+        "value" : "ORACLE_12",
         "contextMode" : false
       }, {
         "show" : true,
@@ -180,7 +180,7 @@
         "show" : true,
         "field" : "PASSWORD",
         "name" : "PASS",
-        "value" : "enc:system.encryption.key.v1:LxnMaJhcoSXS3jz6lOxAFP5q2x7qXV4jYYMssWtD",
+        "value" : "enc:system.encryption.key.v1:9ihwEonYqSdfWgw7+cbgW1I6rH+F31gJLANoYWbb",
         "contextMode" : false
       }, {
         "show" : true,
@@ -388,7 +388,7 @@
         "show" : true,
         "field" : "PASSWORD",
         "name" : "PASS_IMPLICIT_CONTEXT",
-        "value" : "enc:system.encryption.key.v1:pySbWzV6Pz/+BCsZK0eovOLpLOB4XatSGe10C3+f",
+        "value" : "enc:system.encryption.key.v1:i4WfptYxz8yf8RB6PL9XvoGUM/lGsDWF/f4J8o+J",
         "contextMode" : false
       }, {
         "show" : true,

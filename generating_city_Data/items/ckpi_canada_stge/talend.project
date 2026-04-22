@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_GkWQUWGDEe2yWNqZnHuCLQ" label="ckpi_Canada_stge" description="" language="java" technicalLabel="CKPI_CANADA_STGE" local="true" author="_GkWQUmGDEe2yWNqZnHuCLQ" productVersion="Talend Real-time Big Data Platform-8.0.1.20250423_1207-patch" type="DQ" itemsRelationVersion="1.3">
+    <migrationTask xmi:id="_Gr0KQGGDEe2yWNqZnHuCLQ" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_GkWQUmGDEe2yWNqZnHuCLQ" login="talendadmin@henryschein.com" firstName="talend" lastName="admin" type="DQ"/>
+  <TalendProperties:User xmi:id="_54tnMHenEe23MeALoCFqbg" login="navakoti.nidiginti@henryschein.com" firstName="Navakoti" lastName="Nidiginti" type="DQ"/>
+  <TalendProperties:User xmi:id="_54tnMXenEe23MeALoCFqbg" login="anilkumar.parnapalli@henryschein.com" firstName="anilkumar" lastName="parnapalli" type="DQ"/>
+  <TalendProperties:User xmi:id="_DHz3AHn4Ee2capDtqe7hrA" login="mounika.govathoti@henryschein.com" firstName="mounika" lastName="govathoti" type="DQ"/>
+  <TalendProperties:User xmi:id="_DHz3AXn4Ee2capDtqe7hrA" login="saisumanth.kollipara@henryschein.com" firstName="SaiSumanth" lastName="Kollipara" type="DQ"/>
+  <TalendProperties:User xmi:id="_MYSd0IwVEe2nvZdyfskqkQ" login="chennakrishna.tumpiri@henryschein.com" firstName="Chennakrishna" lastName="Thumpiri" type="DQ"/>
+  <TalendProperties:User xmi:id="_YpoTcOi2Ee2m56a9HTgOcg" login="naresh.gopu@henryschein.com" firstName="naresh" lastName="gopu" type="DQ"/>
+  <TalendProperties:User xmi:id="_j-yrcOKZEe6SZaoD14mfJw" login="saianudeep.chevalakesava@henryschein.com" firstName="saianudeep" lastName="chevalakesava" type="DQ"/>
+  <TalendProperties:User xmi:id="_j-yrceKZEe6SZaoD14mfJw" login="trilok.meenampally@henryschein.com" firstName="trilok" lastName="meenampally" type="DQ"/>
+  <TalendProperties:User xmi:id="_j-yrcuKZEe6SZaoD14mfJw" login="satishkumar.gajjala@henryschein.com" firstName="satishkumar" lastName="gajjala" type="DQ"/>
+  <TalendProperties:User xmi:id="_ikU6IJyJEe-ReJZpoWkn9A" login="varun.gurram@henryschein.com" firstName="Varun" lastName="Gurram" type="DQ"/>
+  <TalendProperties:User xmi:id="__W9mULy6Ee-15KD4sRcejg" login="trivikram.molala@henryschein.com" firstName="Trivikram" lastName="Molala" type="DQ"/>
+  <TalendProperties:User xmi:id="_1AQV0O9-Ee-q_pOgNSDQNg" login="hemalatha.k@henryschein.com" firstName="hemalatha" lastName="karthireddy" type="DQ"/>
+  <TalendProperties:User xmi:id="__X4J0C5cEfCBJvA2IT2vEQ" login="janardhan.pottipalli@henryschein.com" firstName="janardhan" lastName="pottipalli" type="DQ"/>
+  <TalendProperties:User xmi:id="_Dyou0D1lEfG_8ZxfqOTMTw" login="user@talend.com"/>
+</xmi:XMI>
